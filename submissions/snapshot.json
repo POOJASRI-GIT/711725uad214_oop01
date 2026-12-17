@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:34:09Z",
+  "generated_at": "2026-12-17T08:35:14Z",
   "installation_id": "60b2dbb5-afeb-454b-aed8-1bfa543ac573",
   "integrity_flags": [],
-  "log_head_hash": "d152476fe198e32e6c4173fee8856f43c53adf7f3163fdd3379b2021104cb0b4",
-  "log_head_seq": 46,
-  "previous_commit": "c7363f553eb6e6c38f7d19a3b2978dbf69fb8535",
-  "previous_snapshot_hash": "ee579d6253d0f33caafbfb7c8c950237c1a1933311d9bf2ddbd231887e2a2c94",
+  "log_head_hash": "77daf8eaaea179809410a556f060e137fce210a902e23834c66ab3b44f15b24e",
+  "log_head_seq": 47,
+  "previous_commit": "06ec6c05d3cd8782d3db353eb473c52a7ca7de0c",
+  "previous_snapshot_hash": "26bec9e1c27870aed9168f1bc46fb09568d1c16b0fd6c0054ea18323d6001cdb",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "c9075c62-4972-4d48-89b5-9f2e6035290f",
+  "snapshot_id": "0c885313-08c3-4beb-9bd8-eb29d1c2d2e0",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -330,9 +330,12 @@
           },
           {
             "activity_id": "m3-fix-super",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m3-is-a",
@@ -401,7 +404,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 3,
+        "activities_passed": 4,
         "activities_total": 15,
         "best_assessment": null,
         "module_id": "m3-inheritance"
@@ -713,7 +716,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 179
+    "xp_total": 185
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -722,6 +725,7 @@
     "work/m2-encapsulation/m2-date.py",
     "work/m2-encapsulation/m2-fix-shared-list.py",
     "work/m2-encapsulation/m2-safe-account.py",
-    "work/m2-encapsulation/m2-temperature.py"
+    "work/m2-encapsulation/m2-temperature.py",
+    "work/m3-inheritance/m3-fix-super.py"
   ]
 }

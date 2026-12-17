@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T09:55:40Z",
+  "generated_at": "2026-12-17T09:56:23Z",
   "installation_id": "60b2dbb5-afeb-454b-aed8-1bfa543ac573",
   "integrity_flags": [],
-  "log_head_hash": "88d648553fb5cb4d920cd8b04cbc81143ed5e56964a898fe7e834f4f76ca3623",
-  "log_head_seq": 117,
-  "previous_commit": "ba9f7892a637064c4926c88eb5b1269904ceefa1",
-  "previous_snapshot_hash": "a75eaf7aabaf0c66f853baa3a998e6ff095bd51080768b00790756e65ea74d04",
+  "log_head_hash": "59d4ae94ceae8b08eb8e600b80546141afb66522f93f7d841945f402908d46ba",
+  "log_head_seq": 118,
+  "previous_commit": "9c9685a400fedca0e910832ea24d2b15a0b06947",
+  "previous_snapshot_hash": "a2e61f0ed15e10224b146c9b4307bb701e581db336319d71dfdf101af6af786e",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "3e440ca3-8b92-45fd-aec9-b4d66022dfd7",
+  "snapshot_id": "fe7aee0c-b9eb-4705-a714-c9cbb196712d",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -714,9 +714,12 @@
         "activities": [
           {
             "activity_id": "m6-bank-errors",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m6-check-dataclass",
@@ -833,13 +836,13 @@
             "passed": true
           }
         ],
-        "activities_passed": 6,
+        "activities_passed": 7,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 437
+    "xp_total": 442
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -861,6 +864,7 @@
     "work/m5-dunder-methods/m5-linked-list.py",
     "work/m5-dunder-methods/m5-playlist.py",
     "work/m5-dunder-methods/m5-vector.py",
+    "work/m6-advanced/m6-bank-errors.py",
     "work/m6-advanced/m6-fix-default.py",
     "work/m6-advanced/m6-traffic.py",
     "work/m6-advanced/m6-version.py"
